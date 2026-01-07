@@ -1,0 +1,25 @@
+{
+    "name": "phaser-demo-bitmaptext-part2",
+    "description": "",
+    "version": "0.0.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/phaser-hiro/phaser3-demo-bitmaptext-part2.git"
+    },
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "homepage": "",
+    "scripts": {
+        "dev": "vite --config vite/config.dev.mjs",
+        "build": "vite build --config vite/config.prod.mjs"
+    },
+    "devDependencies": {
+        "typescript": "~5.7.2",
+        "vite": "^6.3.1"
+    },
+    "dependencies": {
+        "phaser": "^3.90.0",
+        "terser": "^5.39.0"
+    }
+}
