@@ -29,7 +29,7 @@ export interface ScalingMotionConfig {
 }
 
 /**
- *  DynamicBitmapText クラスから継承し、新たにクラスを定義
+ *  ダイナミックビットマップテキスト ≪拡大と縮小≫
  */
 export class DBTScalingMotion extends Phaser.GameObjects.DynamicBitmapText {
     private speed: number = 4;

@@ -31,7 +31,7 @@ export interface WavingMotionConfig {
 }
 
 /**
- *  DynamicBitmapText クラスから継承し、新たにクラスを定義
+ *  ダイナミックビットマップテキスト ≪波の演出≫
  */
 export class DBTWavingMotion extends Phaser.GameObjects.DynamicBitmapText {
     private speed: number = 4;
